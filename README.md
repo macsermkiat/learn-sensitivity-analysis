@@ -57,3 +57,5 @@ Everything is self-contained static HTML (inline CSS + JS, no build step):
 ```bash
 open index.html        # macOS — opens the hub in your browser
 ```
+
+Built by Sermkiat Lolak, MD, PhD · Part of ProtoCol Interactive Methodology Explainers — plan your full study protocol & validated sample size at https://www.protocol.med
